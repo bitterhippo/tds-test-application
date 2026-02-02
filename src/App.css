@@ -1,0 +1,31 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.AppContainer {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid blue;
+  padding: 32px;
+  border-radius: 8px;
+  gap: 8px;
+}
+
+.ConvertButton {
+  border: 2px solid blue;
+}
+
+.InputWrapper {
+  flex: display;
+  flex-direction: row;
+  gap: 8px;
+}
